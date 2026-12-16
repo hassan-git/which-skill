@@ -1,0 +1,11 @@
+{
+  "name": "which-skill-marketplace",
+  "owner": { "name": "hassan-git" },
+  "plugins": [
+    {
+      "name": "which-skill",
+      "source": "./plugins/which-skill",
+      "description": "Recommends which loaded skill fits a task, using your own clash rulings."
+    }
+  ]
+}

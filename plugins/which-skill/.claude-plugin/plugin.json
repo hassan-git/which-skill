@@ -1,0 +1,8 @@
+{
+  "name": "which-skill",
+  "version": "0.1.0",
+  "description": "Recommends which loaded skill fits a task, using your own clash rulings, and writes a skill glossary on request.",
+  "author": {
+    "name": "hassan-git"
+  }
+}
