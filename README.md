@@ -9,13 +9,21 @@ Both only run when you type them, and both read the skills loaded in the session
 
 ## Your rulings
 
-Edit `plugins/which-skill/skills/which-skill/rulings.md` to decide which skill wins when several fit. Neither command ever invents a ruling.
+`plugins/which-skill/skills/which-skill/rulings.md` decides which skill wins when several fit. Neither command ever invents a ruling.
+
+**Changing a ruling.** Each session reads its installed copy, not the repo, so editing the file isn't enough. The easy way is to ask Claude: *"Add this ruling to which-skill and release it: …"*. By hand:
+1. Edit `rulings.md`, raise `version` in `plugins/which-skill/.claude-plugin/plugin.json` (e.g. 0.2.1 → 0.2.2), commit and push.
+2. Cloud sessions pick it up automatically the next time a fresh session starts.
+3. On your computer, run `/plugin marketplace update which-skill-marketplace`, then `/plugin update which-skill@which-skill-marketplace`, then restart Claude Code.
 
 ## Install
 
+On your computer, in Claude Code:
 ```
-/plugin install which-skill --marketplace hassan-git/which-skill
+/plugin marketplace add hassan-git/which-skill
+/plugin install which-skill@which-skill-marketplace
 ```
+Cloud sessions install it through the environment's setup script.
 
 ## Tests
 

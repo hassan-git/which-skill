@@ -1,7 +1,7 @@
 # Skill clash rulings
 
 My own decisions about which skill wins when two or more skills fit the same task.
-`/which-skill` and `/glossary` read this file. Edit it freely: add a `###` entry under
+`/which-skill` and `/glossary` read this file. After editing, follow "Changing a ruling" in the README so installed copies update. Add a `###` entry under
 "Ruled" for each new decision, and move a clash out of "Undecided" once you rule on it.
 
 ## Ruled
